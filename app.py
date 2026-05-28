@@ -7,7 +7,7 @@ from stoken import endata,dndata  # used to sign data passing through urls
 from mysql.connector import (connection) #used to connect mysql server
 import flask_excel as excel #used to generate data in excel format
 import re #used for regular expression operations
-mydb=connection.MySQLConnection(user='root',host='localhost',password='Kavya@8790',database='snmdb')
+mydb=connection.MySQLConnection(user='flaskuser',host='localhost',password='password',database='flaskdb')
 app=Flask(__name__)
 excel.init_excel(app) #initialize excel in flask app
 app.secret_key='code678'
